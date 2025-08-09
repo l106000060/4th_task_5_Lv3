@@ -1,0 +1,70 @@
+@import "../../node_modules/bootstrap/scss/functions";
+@import "./helpers/variables";
+@import "../../node_modules/bootstrap/scss/bootstrap.scss";
+@import "base";
+
+@import "./layout/header.scss";
+@import "./layout/footer.scss";
+@import "./pages/index.scss";
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
+
+.max-width-2p75 {
+  max-width: 2.75rem;
+}
+
+.max-w-1076 {
+  max-width: 1076px;
+}
+
+.max-w-20 {
+  max-width: 20px;
+}
+
+.max-w-120 {
+  max-width: 7.5rem;
+}
+
+.btn-third:hover {
+  background: lighten($gray-200, 5%);
+}
+
+.btn-third:focus {
+  background: $gray-400;
+  border: 1px solid transparent !important;
+}
+
+.rounded-m {
+  border-radius: $border-radius-m;
+}
+
+.rounded-xl {
+  border-radius: $border-radius-xl;
+}
+
+.rounded-xxl {
+  border-radius: $border-radius-xxl;
+}
+
+.w20-h20 {
+  width: 20px;
+  height: 20px;
+}
+
+.placedholder::placeholder {
+  color: $gray-800;
+  font-size: 1rem;
+}
+
+.resize-none {
+  resize: none;
+}
+
+.pe-547 {
+  margin-right: 547px;
+}
+.max-width-616 {
+  max-width: 616px;
+}
